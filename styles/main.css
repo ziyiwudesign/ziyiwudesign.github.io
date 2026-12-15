@@ -109,9 +109,18 @@ header{
     transform-origin: bottom center;
 }
 
-.welcome h1 span:hover{
-    transform: scale(1.05);
-    color: #E89B1E;
+@media (hover:hover){
+    .welcome h1 span:hover{
+        transform: scale(1.05);
+        color: #E89B1E;
+    }
+}
+
+@media (hover:none){
+    .welcome h1{
+        touch-action: pan-y;
+        user-select: none;
+    }
 }
 
 .get-started{
@@ -253,7 +262,13 @@ header{
     transition: color 0.4s;
 }
 
-.arrow:is(:hover, :active){
+@media (hover: hover){
+    .arrow:hover{
+        color: #E89B1E;
+    }
+}
+
+.arrow:active{
     color: #E89B1E;
 }
 
@@ -497,7 +512,12 @@ footer > a{
     transition: color 0.4s;
 }
 
-.lightbox button:is(:hover, :active){
+@media (hover: hover){
+    .lightbox button:hover{
+        color: #EDE8DF;
+    }
+}
+.lightbox button:active{
     color: #EDE8DF;
 }
 
@@ -906,7 +926,7 @@ footer > a{
 
     /* contact page */
     .contact-page main{
-        background-size: 250;
+        background-size: 250px;
     }
 
     .contact{

@@ -110,6 +110,32 @@
 
       gallery.scrollBy(direction * (image.getBoundingClientRect().width + gap), 0);
     }
+
+    // welcome touch animation
+    const welcome = document.querySelector(".welcome h1");
+    let lastLetter = null;
+
+    function touchWelcome(event){
+      const touch = event.touches[0];
+      const letter = document.elementFromPoint(touch.clientX, touch.clientY);
+
+      if(letter && letter.matches(".welcome h1 span") && letter !== lastLetter){
+        lastLetter = letter;
+
+        letter.animate([
+          {transform: "scale(1)", color: "#1C1C1C"},
+          {transform: "scale(1.05)", color: "#E89B1E"},
+          {transform: "scale(1)", color: "#1C1C1C"}
+        ], 600);
+      }
+    }
+
+    welcome.addEventListener("touchstart", function(event){
+      lastLetter = null;
+      touchWelcome(event);
+    });
+
+    welcome.addEventListener("touchmove", touchWelcome);
   </script>
 
 </body>
