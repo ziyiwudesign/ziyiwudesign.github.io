@@ -968,3 +968,23 @@ footer > a{
     }
 
 }
+
+/* page fade in */
+main{
+    animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    main{
+        animation: none;
+    }
+}
