@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Truculenta:opsz,wght@12..72,100..900&display=swap" rel="stylesheet">
+
+  <link href="styles/main.css" rel="stylesheet">
+  <title>Ziyi Wu - Graphic Designer in Toronto</title>
+</head>
+
+<body>
+  <header>
+      <a href="index.html" class="logo"> <img src="images/Logo.svg" alt="Cat Logo"> <span>ZIYI</span>
+      </a>
+
+      <button class="menu-button" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav>
+        <a href="index.html" class="active">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="work.html">WORK</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+  </header>
+  
+  <main>
+    <section class="welcome">
+      <h1><span>W</span><span>E</span><span>L</span><span>C</span><span>O</span><span>M</span><span>E</span><span>!</span><span>!</span></h1>
+      
+      <a href="#about" class="get-started">
+        <img src="images/getyellow.svg" alt="Get Started">
+      </a>
+    </section>
+
+    <section id="about" class="about">
+      <img src="images/Hello.svg" alt="Hello">
+      
+      <div class="about-text">
+        <h2> HI, I'M ZIYI! </h2>
+        <p> I'm a graphic design student in Toronto. I love illustration, branding, and my cat. </p>
+        
+        <a href="about.html" class="button"> MORE ABOUT ME </a>
+      
+      </div>
+    </section>
+
+    <section class="work">
+      <h2> SELECTED WORK </h2>
+
+      <div class="gallery-box">
+        <button class="arrow left" onclick="moveGallery(-1)">&#10094;</button>
+
+        <div class="work-gallery">
+          <img src="work/spotify1.png" alt="Spotify 1">
+          <img src="work/spotify2.png" alt="Spotify 2">
+          <img src="work/spotify3.png" alt="Spotify 3">
+          <img src="work/spotify4.png" alt="Spotify 4">
+          <img src="work/spotify5.png" alt="Spotify 5">
+          <img src="work/duolingo1.png" alt="Duolingo 1">
+          <img src="work/duolingo2.png" alt="Duolingo 2">
+          <img src="work/duolingo3.png" alt="Duolingo 3">
+        </div>
+
+        <button class="arrow right" onclick="moveGallery(1)">&#10095;</button>
+      
+      </div>
+
+      <a href="work.html" class="button"> VIEW MY WORK </a>
+
+    </section>
+
+
+  </main>
+
+  <footer>
+    <div class="footer-nav">
+      <a href="index.html">HOME</a>
+      <a href="about.html">ABOUT</a>
+      <a href="work.html">WORK</a>
+      <a href="contact.html">CONTACT</a>
+    </div>
+
+    <p> &copy; 2026 Ziyi Wu </p>
+
+    <a href="mailto:canadawzy@hotmail.com"> canadawzy@hotmail.com </a>
+  </footer>
+
+  <script>
+    // open and close menu
+    const menuButton = document.querySelector(".menu-button");
+    const nav = document.querySelector("nav");
+
+    menuButton.addEventListener("click", function(){
+      nav.classList.toggle("show");
+    });
+
+    // selected work gallery
+    function moveGallery(direction){
+      const gallery = document.querySelector(".work-gallery");
+      const image = gallery.querySelector("img");
+      const gap = parseFloat(getComputedStyle(gallery).gap);
+
+      gallery.scrollBy(direction * (image.getBoundingClientRect().width + gap), 0);
+    }
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Truculenta:opsz,wght@12..72,100..900&display=swap" rel="stylesheet">
+
+  <link href="styles/main.css" rel="stylesheet">
+  <title>About-Ziyi Wu</title>
+</head>
+
+<body class="about-page">
+  <header>
+      <a href="index.html" class="logo"> <img src="images/Logo.svg" alt="Cat Logo"> <span>ZIYI</span>
+      </a>
+
+      <button class="menu-button" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html" class="active">ABOUT</a>
+        <a href="work.html">WORK</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+  </header>
+  
+  <main>
+    <section class="about-intro">
+      <div class="about-content">
+        <img src="images/Hello.svg" alt="Hello">
+
+        <div class="intro-text">
+         <h1> ZIYI WU </h1>
+    
+            <p> I'm a graphic design student at George Brown Polytechnic in Toronto! I enjoy illustration, branding, and experimenting with different design styles. I love playing with colours, shapes, and characters to bring my ideas to life. </p>
+
+            <h2> JESSICA </h2>
+
+            <p> My cat and creative partner! She was born in 2024 and loves keeping me company while I work, bringing joy and inspiration to my creative life. </p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-nav">
+      <a href="index.html">HOME</a>
+      <a href="about.html">ABOUT</a>
+      <a href="work.html">WORK</a>
+      <a href="contact.html">CONTACT</a>
+    </div>
+
+    <p> &copy; 2026 Ziyi Wu </p>
+
+    <a href="mailto:canadawzy@hotmail.com"> canadawzy@hotmail.com </a>
+  </footer>
+
+  <!--open and close menu -->
+  <script>
+    const menuButton = document.querySelector(".menu-button");
+    const nav = document.querySelector("nav");
+
+    menuButton.addEventListener("click", function(){
+      nav.classList.toggle("show");
+    });
+  </script>
+
+</body>
+
+</html>

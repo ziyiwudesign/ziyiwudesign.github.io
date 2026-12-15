@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Truculenta:opsz,wght@12..72,100..900&display=swap" rel="stylesheet">
+
+  <link href="styles/main.css" rel="stylesheet">
+  <title>Work-Ziyi Wu</title>
+</head>
+
+<body class="work-page">
+  <header>
+      <a href="index.html" class="logo"> <img src="images/Logo.svg" alt="Cat Logo"> <span>ZIYI</span>
+      </a>
+
+      <button class="menu-button" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="work.html" class="active">WORK</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+  </header>
+  
+  <main>
+    <!-- spotify -->
+    <section class="project">
+        <div class="project-images spotify">
+          <img src="work/spotify1.png" alt="Spotify 1">
+          <img src="work/spotify2.png" alt="Spotify 2">
+          <img src="work/spotify3.png" alt="Spotify 3">
+          <img src="work/spotify4.png" alt="Spotify 4">
+          <img src="work/spotify5.png" alt="Spotify 5">
+        </div>
+
+        <div class="project-text">
+            <h2>YOUR MOMENT. YOUR MUSIC. YOUR VIBE.</h2>
+            <p>This group advertising project explores how Spotify fits into everyday life. We created four posters to highlight the different benefits of Spotify Premium. I was responsible for the visual design and illustrations, using bold colours, playful characters, and everyday scenes to create a fun and cohesive advertising campaign.</p>
+            <p class="project-info">Group Project | OOH Advertising & Illustration | 2026 </p>
+        </div>
+    </section>
+    
+    <!-- duolingo -->
+    <section class="project">
+        <div class="project-images">
+          <img src="work/duolingo1.png" alt="Duolingo 1">
+          <img src="work/duolingo2.png" alt="Duolingo 2">
+          <img src="work/duolingo3.png" alt="Duolingo 3">
+        </div>
+
+        <div class="project-text">
+            <h2>LEARN WITH DUOLINGO!</h2>
+            <p>This poster series explores three aspects of learning with Duolingo: daily progress, learning through games, and continuous learning. I used playful characters, bright colours, and expressive typography to make learning feel fun and engaging. The three posters connect to form one continuous illustration.</p>
+            <p class="project-info">Poster Series | Typography & Illustration | 2026 </p>
+        </div>
+    </section>
+
+    <p class="more-work">MORE TO COME...</p>
+    
+  </main>
+
+  <!-- lightbox -->
+  <div id="lightbox" class="lightbox">
+    <button class="close"> &times; </button>
+    <button class="prev"> &#10094; </button>
+    <img id="lightbox-image" src="" alt="Enlarged artwork">
+    <button class="next"> &#10095; </button>
+  </div>
+
+  <footer>
+    <div class="footer-nav">
+      <a href="index.html">HOME</a>
+      <a href="about.html">ABOUT</a>
+      <a href="work.html">WORK</a>
+      <a href="contact.html">CONTACT</a>
+    </div>
+
+    <p> &copy; 2026 Ziyi Wu </p>
+
+    <a href="mailto:canadawzy@hotmail.com"> canadawzy@hotmail.com </a>
+  </footer>
+  <!-- lightbox script -->
+  <script>
+    const lightbox = document.querySelector("#lightbox");
+    const lightboxImage = document.querySelector("#lightbox-image");
+    const images = document.querySelectorAll(".project-images img");
+    const close = document.querySelector(".close");
+    const prev = document.querySelector(".prev");
+    const next = document.querySelector(".next");
+    
+    // current image index
+    let i = 0;
+    
+    // open lightbox
+    images.forEach(function(img, index){
+        img.addEventListener("click",function(){
+            i = index;
+            lightboxImage.src=img.src;
+            lightbox.style.display="flex";
+        });
+    });
+
+    // close button
+    close.addEventListener("click", function(){
+      lightbox.style.display = "none";    
+    });
+
+    // click outside to close
+    lightbox.addEventListener("click", function(event){
+      if(event.target === lightbox){
+        lightbox.style.display = "none";
+      }
+    });
+
+    // previous image
+    prev.addEventListener("click", function(){
+      if(i > 0){
+        i--;
+        lightboxImage.src = images[i].src;
+      }
+    });
+
+    // next image
+    next.addEventListener("click", function(){
+      if(i < images.length - 1){
+        i++;
+        lightboxImage.src = images[i].src;
+      }
+    });
+  
+  </script>
+
+  <!--open and close menu -->
+  <script>
+    const menuButton = document.querySelector(".menu-button");
+    const nav = document.querySelector("nav");
+
+    menuButton.addEventListener("click", function(){
+      nav.classList.toggle("show");
+    });
+  </script>
+  
+</body>
+
+</html>

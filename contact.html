@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Truculenta:opsz,wght@12..72,100..900&display=swap" rel="stylesheet">
+
+  <link href="styles/main.css" rel="stylesheet">
+  <title>Contact-Ziyi Wu</title>
+</head>
+
+<body class="contact-page">
+  <header>
+      <a href="index.html" class="logo"> <img src="images/Logo.svg" alt="Cat Logo"> <span>ZIYI</span>
+      </a>
+
+      <button class="menu-button" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="work.html">WORK</a>
+        <a href="contact.html" class="active">CONTACT</a>
+      </nav>
+  </header>
+  
+  <main>
+    <section class="contact">
+        <div class="contact-text">
+         <h1> LET'S CONNECT! </h1>
+    
+            <p> ZIYI WU</p>
+
+            <p> E-MAIL: <a href="mailto:canadawzy@hotmail.com"> canadawzy@hotmail.com </a> </p>
+
+            <p>LINKEDIN: <a href="https://www.linkedin.com/in/ziyi-wu-3a25aa456/" target="_blank">View Profile</a></p>
+
+        </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-nav">
+      <a href="index.html">HOME</a>
+      <a href="about.html">ABOUT</a>
+      <a href="work.html">WORK</a>
+      <a href="contact.html">CONTACT</a>
+    </div>
+
+    <p> &copy; 2026 Ziyi Wu </p>
+
+    <a href="mailto:canadawzy@hotmail.com"> canadawzy@hotmail.com </a>
+  </footer>
+
+  <!--open and close menu -->
+  <script>
+    const menuButton = document.querySelector(".menu-button");
+    const nav = document.querySelector("nav");
+
+    menuButton.addEventListener("click", function(){
+      nav.classList.toggle("show");
+    });
+  </script>
+
+</body>
+
+</html>
